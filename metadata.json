@@ -1,0 +1,5 @@
+{
+  "name": "OU Deadline to Calendar",
+  "description": "Quickly convert your Open University assessment schedules into downloadable Google Calendar files using AI-powered text parsing.",
+  "requestFramePermissions": []
+}
